@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+.carousel-scene {
+  --carousel-radius: 650px;
+  height: 25rem;
+  overflow: hidden;
+  
+}
+
+.carousel-ring {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  animation: garage-carousel 28s linear infinite;
+}
+
+.carousel-ring:hover,
+.carousel-ring:focus-within {
+  animation-play-state: paused;
+}
+
+.carousel-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(480px, 80vw);
+  backface-visibility: hidden;
+  border-radius: 1rem;
+}
+
+@keyframes garage-carousel {
+  from {
+    transform: rotateY(0deg);
+  }
+
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-ring {
+    animation: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .carousel-scene {
+    --carousel-radius: 430px;
+    height: 24rem;
+  }
+
+  .carousel-card {
+    width: min(320px, 75vw);
+  }
+}
+
+@media (max-width: 600px) {
+  .carousel-scene {
+    --carousel-radius: 300px;
+    height: 22rem;
+  }
+
+  .carousel-card {
+    width: min(220px, 70vw);
+  }
+}
