@@ -42,7 +42,7 @@ export default function Navbar() {
   }, [])
 
   return (
-    <header className="fixed left-0 top-0 z-50 w-full bg-[#211345] text-white">
+    <header className="sticky top-0 z-50 w-full bg-[#211345] text-white">
       <nav aria-label="Navigation principale" className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-4">
       <h1 className="text-4xl font-bold text-white">
         Garage<span className="text-[#F49220]">Digit</span>

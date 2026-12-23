@@ -52,7 +52,7 @@ const abonnements = [
 
 function Subscription() {
   return (
-    <section id="abonnements" className=" px-6 py-20 md:px-12 lg:px-20">
+    <section id="abonnements" className=" px-6 py-15 md:px-12 lg:px-20">
       <div className="mx-auto max-w-7xl">
 
         {/* En-tête */}

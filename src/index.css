@@ -2,7 +2,7 @@
 
 .carousel-scene {
   --carousel-radius: 650px;
-  height: 25rem;
+  height: 20rem;
   overflow: hidden;
   
 }
@@ -66,3 +66,4 @@
     width: min(220px, 70vw);
   }
 }
+

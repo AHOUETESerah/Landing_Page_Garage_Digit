@@ -1,7 +1,7 @@
 
 export default function About() {
   return (
-    <section id="a-propos" className="px-6 py-15 text-[#211345]">
+    <section id="a-propos" className="px-6 py-15 text-[#211345] ">
       <div className="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-2">
         <div className="px-10">
           <img src="/images/img2.jpeg" alt="Voiture dans un garage automobile" className="h-72 w-full -rotate-5 rounded-2xl object-cover shadow-xl transition-transform duration-300 hover:rotate-0 md:h-[420px]"/>
